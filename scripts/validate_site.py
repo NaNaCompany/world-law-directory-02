@@ -24,7 +24,10 @@ for e in c['collections']:
   assert d['sourceFamily']=='UK-CLML' and d['sourceRepository']=='world-law-uk' and d['sourceBaseURL']=='https://nanalab.kr/world-law-uk/'
   assert json.loads(review)['sourceFamily']=='UK-CLML' and json.loads(review)['country']=='GB'
   assert not json.loads(review)['rightsEditionScope']['publicDomain'] and json.loads(review)['rightsEditionScope']['positiveLicence'].startswith('Open Government Licence v3.0')
-  if e['id']=='ukpga-2025-20261217':
+  if e['id']=='ukpga-2024-20261217':
+   assert json.loads(review)['sourceYear']==2024 and json.loads(review)['sourceBodyPages']==986
+   assert all(x['language']=='en' and x['canonicalURL'].startswith(d['sourceBaseURL']+'world-laws/') and x['officialURL'].startswith('https://www.legislation.gov.uk/ukpga/2024/') for x in expected)
+  elif e['id']=='ukpga-2025-20261217':
    assert json.loads(review)['sourceYear']==2025 and json.loads(review)['sourceBodyPages']==1377
    assert all(x['language']=='en' and x['canonicalURL'].startswith(d['sourceBaseURL']+'world-laws/') and x['officialURL'].startswith('https://www.legislation.gov.uk/ukpga/2025/') for x in expected)
   else:
