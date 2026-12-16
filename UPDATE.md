@@ -31,3 +31,7 @@ Adds128 original source-context links and127 new wordings after exact source09 G
 ## 2026-12-16 - Verified Title42 missing-source continuation,batch2
 
 Adds471 verified original source-context links and466 new wordings after exact source09 Git/Pages/all-public-entity verification. Five identical-sentence pairs retain distinct enacted program scopes andcredits. Seventy citation comparisons bind107 exact references;one XML-only reserved placeholder is preserved with its own processing notice. Existing seven fixed collections,3544 source links and35 protected files are unchanged. Current discovery has4015 original body links without copying legal text. Every HTML keeps publisher tags,noscript,local-host guard andshared book loader.
+
+## 2026-12-17 - Verified Title42 additional source sections
+
+Adds245 verified original source-context links,244 within-batch body hashes and236 new global wordings after exact source09 Git/Pages/all-public-entity verification. Nine contexts repeat earlier wording in distinct enacted scopes;two overlap one within-batch pair. Source39 partial-text sections omit95 tables andtheir ownfootnotes,with allomissions marked. Seventy sections retain80 original Omitted labels andeight headings preserve source inline markup. Existing eight fixed collections,4015 source links and40 protected files remain unchanged. The directory has4260 original links without copying legal bodies. AllHTML retains publisher integrations,noscript,local-host protection andshared book loader.
