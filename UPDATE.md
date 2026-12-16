@@ -11,3 +11,7 @@ Adds1311 original-body links with1310 new wordings. Source09 exactGitarchive/Pag
 ## 2026-12-16 — Verified Title50 continuation
 
 Adds939 original source-context links and936 globally new wordings after exact source09 Git/Pages/all-public-entity verification. Existing Title48 andTitle49 fixed collections,1,693 links andten protected files remain unchanged. The directory now links2,632 original bodies without copying legal bodies. One new source has an explicit table omission; original-source edition,reuse andpartial-text notices remain attached. Every HTML retains publisher integrations,noscript,preview guard andshared banner.
+
+## 2026-12-16 — Verified Title51 continuation
+
+Adds247 independently matched original source-context links and247 globally new wordings after exactsource09 Git/Pages/allpublicentity verification. Allthree previous fixedcollections,2,632links and15protectedfiles remain unchanged. The directory nowlinks2,879originalbodies without copying legaltext. Original editions,credits,reuse scope andomission notices remain attached. AllHTML retainpublisher integrations,noscript,preview guard andshared banner.
