@@ -24,7 +24,13 @@ for e in c['collections']:
   assert d['sourceFamily']=='UK-CLML' and d['sourceRepository']=='world-law-uk' and d['sourceBaseURL']=='https://nanalab.kr/world-law-uk/'
   assert json.loads(review)['sourceFamily']=='UK-CLML' and json.loads(review)['country']=='GB'
   assert not json.loads(review)['rightsEditionScope']['publicDomain'] and json.loads(review)['rightsEditionScope']['positiveLicence'].startswith('Open Government Licence v3.0')
-  assert all(x['language']=='en' and x['canonicalURL'].startswith(d['sourceBaseURL']+'world-laws/') and x['officialURL'].startswith('https://www.legislation.gov.uk/ukpga/2026/') for x in expected)
+  if e['id']=='ukpga-2025-20261217':
+   assert json.loads(review)['sourceYear']==2025 and json.loads(review)['sourceBodyPages']==1377
+   assert all(x['language']=='en' and x['canonicalURL'].startswith(d['sourceBaseURL']+'world-laws/') and x['officialURL'].startswith('https://www.legislation.gov.uk/ukpga/2025/') for x in expected)
+  else:
+   assert e['id']=='ukpga-2026-20261217'
+   assert all(x['language']=='en' and x['canonicalURL'].startswith(d['sourceBaseURL']+'world-laws/') and x['officialURL'].startswith('https://www.legislation.gov.uk/ukpga/2026/') for x in expected)
+
  else:
   assert all(x['language']=='en' and x['canonicalURL'].startswith(d['sourceBaseURL']+'world-laws/') and x['officialURL'].startswith('https://uscode.house.gov/') for x in expected)
 
