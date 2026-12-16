@@ -1,0 +1,11 @@
+{
+  "schemaVersion": 1,
+  "files": {
+    "collections/us-title48-pl119-154-20261216-batch1/index.html": "064bcb2850dcffcf811f05efc2b5edb34ee2fd252422242b5dd6b5dd400c3afe",
+    "collections/us-title48-pl119-154-20261216-batch1/en/index.html": "81bd39f0b5ca904bef2c4f03eda996d139d732609771244d14240efe833b4122",
+    "collections/us-title48-pl119-154-20261216-batch1/zh/index.html": "5e61837832514e719eede09bf2c5d7cc603183fd3429a6eff87b5c316170363e",
+    "collections/us-title48-pl119-154-20261216-batch1/es/index.html": "ae4354c72b76886c7f76418f08bc04914cdb6947c00e9d6247b62b36f80da961",
+    "collections/us-title48-pl119-154-20261216-batch1/source-admission.json": "18ad7d9cdf31de53fc5b590defe1d12ba3ae1aa41d14100ce9196b756263eeaf"
+  },
+  "scope": "Immutable fixed collection pages and admission records."
+}

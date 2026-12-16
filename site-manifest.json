@@ -1,0 +1,23 @@
+{
+  "repository": "world-law-directory-02",
+  "pages": {
+    "collections/us-title48-pl119-154-20261216-batch1/index.html": "064bcb2850dcffcf811f05efc2b5edb34ee2fd252422242b5dd6b5dd400c3afe",
+    "collections/us-title48-pl119-154-20261216-batch1/en/index.html": "81bd39f0b5ca904bef2c4f03eda996d139d732609771244d14240efe833b4122",
+    "collections/us-title48-pl119-154-20261216-batch1/zh/index.html": "5e61837832514e719eede09bf2c5d7cc603183fd3429a6eff87b5c316170363e",
+    "collections/us-title48-pl119-154-20261216-batch1/es/index.html": "ae4354c72b76886c7f76418f08bc04914cdb6947c00e9d6247b62b36f80da961",
+    "index.html": "a4d527458b49f23f5cdb5db1a8c9ab565ebe7e54a368ba4576bf169ee0c5b230",
+    "en/index.html": "7d63f444c30497cf493e7c6f320b66140539f7475329a73112ee240fd01deb91",
+    "zh/index.html": "1ac4ac6fdd71cc1f3fee1e7557e2df05c7d7ac51ffd7a67a28574f918c6e5f6e",
+    "es/index.html": "81d797c15c8cb8d4fe439cdd8519ee71e95f044507c9ee4e837a0b4269a530d2",
+    "license/index.html": "233cdfb0e599dd1c0e4432be8e74686cfd8362f3422699d53179f2236a0f48a8",
+    "privacy/index.html": "2a8e7ce7c0cc6fedea84c54cdc3ee444f7f3e5cc9550b6ce51b2c73a67f3e152"
+  },
+  "counts": {
+    "HTMLPages": 10,
+    "collections": 1,
+    "originalBodyLinks": 382,
+    "copiedLegalBodyPages": 0,
+    "machineTranslatedBodies": 0
+  },
+  "scope": "Additional continuation collections, separate from established root aggregate counts. Not national coverage or indexing."
+}
