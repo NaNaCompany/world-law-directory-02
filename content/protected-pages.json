@@ -35,7 +35,12 @@
     "collections/us-title42-pl119-154-20261216-remainder-batch1/en/index.html": "2bd2534d486ade52ad17cc650e34dc2700dba12d8ed5686fdef6be5deb65a0fb",
     "collections/us-title42-pl119-154-20261216-remainder-batch1/zh/index.html": "91e5a187c1191ebb601e10ddab16d4c9af452505592488d4b2e1edc81fc60577",
     "collections/us-title42-pl119-154-20261216-remainder-batch1/es/index.html": "1b752d06199522aa563d08abab48a81dc8e60a6509c3a9639dbe34b781f44918",
-    "collections/us-title42-pl119-154-20261216-remainder-batch1/source-admission.json": "7ea9f68e164a715a6e50ab5680d0a9c2cf02b826841abbb50345366242cd168f"
+    "collections/us-title42-pl119-154-20261216-remainder-batch1/source-admission.json": "7ea9f68e164a715a6e50ab5680d0a9c2cf02b826841abbb50345366242cd168f",
+    "collections/us-title42-pl119-154-20261216-remainder-batch2/index.html": "be3fd918b2d59697c0663f228d47606f5ecf863caf39aa10941b2103d0757f19",
+    "collections/us-title42-pl119-154-20261216-remainder-batch2/en/index.html": "42a2439c6e411114df23b807b4acc930f68a538432d03b946300992be50ff12a",
+    "collections/us-title42-pl119-154-20261216-remainder-batch2/zh/index.html": "76f3e21e4eb874c526a1fbbba2ab063823183bcba0b2699de47076f0f92fa510",
+    "collections/us-title42-pl119-154-20261216-remainder-batch2/es/index.html": "b3fcc7290dc9e9def7c136a8447c50ead45ddda6f027749313065b799c04a65c",
+    "collections/us-title42-pl119-154-20261216-remainder-batch2/source-admission.json": "88d29677e848a3bb37ebc4cf3ba263bd8d2cf0b220790203cc68aabde87d88a5"
   },
   "scope": "Immutable fixed collection pages and admission records."
 }
