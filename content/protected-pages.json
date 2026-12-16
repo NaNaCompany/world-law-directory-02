@@ -20,7 +20,12 @@
     "collections/us-title51-pl119-154-20261216-batch1/en/index.html": "aaa0d88d071acd8511c1e47c66ef77a50f96ebc2182947f7f7769a97ca1ba499",
     "collections/us-title51-pl119-154-20261216-batch1/zh/index.html": "30d909bc84b382c898653355a81fa4db355c77eb7fabe3bc6304e534ed4616d2",
     "collections/us-title51-pl119-154-20261216-batch1/es/index.html": "00ce512a2ce54cc5de0e62046facc406c4f2563a54818cb35241f0c5adbda990",
-    "collections/us-title51-pl119-154-20261216-batch1/source-admission.json": "aef5dcfafbc51a3087bfe6e740a3faa80e4d8e18f007f13871bba07badfe1356"
+    "collections/us-title51-pl119-154-20261216-batch1/source-admission.json": "aef5dcfafbc51a3087bfe6e740a3faa80e4d8e18f007f13871bba07badfe1356",
+    "collections/us-title52-pl119-154-20261216-batch1/index.html": "20a0ed6c08f0f177e0422a1e52f49fa92538c1e299b38a6a3cdcee50de330c12",
+    "collections/us-title52-pl119-154-20261216-batch1/en/index.html": "53ac1a290b9cee92a61d37bc6a809d0a4969b408df3c98963981bc3e5fdd1e16",
+    "collections/us-title52-pl119-154-20261216-batch1/zh/index.html": "f3320d257cfda3c6122ccd48d3bcad36ba29cd0a3a97607822222608b8b6367c",
+    "collections/us-title52-pl119-154-20261216-batch1/es/index.html": "aed2fe4d46949806410635caf91c2add3b6ea6fdd01acfb16996d0aec9bae9f7",
+    "collections/us-title52-pl119-154-20261216-batch1/source-admission.json": "309e3c69ecb77bca5b54330466bae1d0deaf690aa685b3165d60889912a6dee9"
   },
   "scope": "Immutable fixed collection pages and admission records."
 }

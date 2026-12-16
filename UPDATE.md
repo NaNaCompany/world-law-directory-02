@@ -15,3 +15,7 @@ Adds939 original source-context links and936 globally new wordings after exact s
 ## 2026-12-16 — Verified Title51 continuation
 
 Adds247 independently matched original source-context links and247 globally new wordings after exactsource09 Git/Pages/allpublicentity verification. Allthree previous fixedcollections,2,632links and15protectedfiles remain unchanged. The directory nowlinks2,879originalbodies without copying legaltext. Original editions,credits,reuse scope andomission notices remain attached. AllHTML retainpublisher integrations,noscript,preview guard andshared banner.
+
+## 2026-12-16 — Verified Title52 continuation
+
+Adds171 original source-context links and170 newwordings after exactsource09 Git/Pages/allpublicentity verification. Both separately scoped HAVA report provisions remainlinked;shared wording is countedonce. Two originalOmitted labels arepreserved. Existing four fixedcollections,2,879links and20protectedfiles remainunchanged. This directory nowlinks3,050originalbodies without copying legaltext. EveryHTML retains publisher tags,noscript,preview guard andshared book loader.
