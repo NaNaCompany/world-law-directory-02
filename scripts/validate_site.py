@@ -8,10 +8,13 @@ R=Path(__file__).resolve().parents[1]
 def load(n):return json.loads((R/n).read_text(encoding='utf-8'))
 def sha(v):return hashlib.sha256(v if isinstance(v,bytes) else v.encode()).hexdigest()
 c=load('content/collections.json');m=load('site-manifest.json');BASE=c['baseURL'];assert c['repository']=='world-law-directory-02' and BASE=='https://nanalab.kr/world-law-directory-02/'
-assert len(sys.argv)==2,'Supply the exact verified original-source archive checkout for this admission'
-S=Path(sys.argv[1]).resolve();allowed=set();count=0
+assert len(sys.argv)>=2,'Supply every exact verified original-source checkout required by the collections'
+sources={}
+for arg in sys.argv[1:]:
+ root=Path(arg).resolve();repo=json.loads((root/'content/documents.json').read_text(encoding='utf-8'))['repository'];assert repo not in sources;sources[repo]=root
+allowed=set();count=0
 for e in c['collections']:
- d=e['sourceDescriptor'];raw=(S/d['catalogPath']).read_bytes();assert sha(raw)==d['catalogSHA256'] and len(raw)==d['catalogBytes'];source=json.loads(raw);docs=source['documents'];assert len(docs)==d['sourceBodyPages']
+ d=e['sourceDescriptor'];S=sources[d['sourceRepository']];raw=(S/d['catalogPath']).read_bytes();assert sha(raw)==d['catalogSHA256'] and len(raw)==d['catalogBytes'];source=json.loads(raw);docs=source['documents'];assert len(docs)==d['sourceBodyPages']
  expected=[{'id':x['id'],'title':x['title'],'sourceIdentifier':x['sourceIdentifier'],'canonicalURL':x['canonicalUrl'],'officialURL':x['sourcePage'],'sourceCredit':x['sourceCredit'],'edition':x['revisionIdentifier'],'retainedBodySHA256':x['retainedStatutoryBodySha256'],'sourceXMLSHA256':x['sourceSha256'],'language':x['documentLanguage'],'partialText':x['officialSourceExcerpt']} for x in docs]
  assert e['records']==expected and len({x['id'] for x in expected})==len(expected)
  assert d['sourceCommit']==c['admissionPins'][e['id']]['sourceCommit'] and len(d['sourceCommit'])==40 and re.fullmatch('[0-9a-f]{40}',d['sourceCommit'])
