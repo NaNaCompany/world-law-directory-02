@@ -23,3 +23,7 @@ Adds171 original source-context links and170 newwordings after exactsource09 Git
 ## 2026-12-16 - Verified Title54 continuation
 
 Adds 366 original source-context links and 366 new wordings after exact source09 Git/Pages/all-public-entity verification. Two factual display headings omit exact editorial footnotes without applying suggested capitalization; original source rendering is unchanged. Existing five fixed collections, 3,050 links and 25 protected files are unchanged. The directory now links 3,416 original bodies without copying legal text. Every HTML retains publisher tags, noscript, the preview guard and the shared book loader.
+
+## 2026-12-16 - Verified Title42 missing-source continuation
+
+Adds128 original source-context links and127 new wordings after exact source09 Git/Pages/all-public-entity verification. The separate health-professions/nursing technical-assistance provisions share wording but have different source scopes. Twenty citation-display cases bind21 exact references without changing original wording. Existing six fixed collections,3416 links and30 protected files are unchanged. The directory now links3544 original bodies without copying legal text. Every HTML retains publisher tags,noscript,the preview guard andthe shared book loader.
