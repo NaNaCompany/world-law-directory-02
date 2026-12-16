@@ -20,7 +20,14 @@ for e in c['collections']:
  assert d['sourceCommit']==c['admissionPins'][e['id']]['sourceCommit'] and len(d['sourceCommit'])==40 and re.fullmatch('[0-9a-f]{40}',d['sourceCommit'])
  assert sha((S/e['sourceReleasePath']/'sitemap.xml').read_bytes())==d['sourceSitemapSHA256']
  review=(S/e['sourceReleasePath']/'source-review.json').read_bytes();assert sha(review)==d['publicSourceReviewSHA256'];assert json.loads(review)['passed']
- assert all(x['language']=='en' and x['canonicalURL'].startswith(d['sourceBaseURL']+'world-laws/') and x['officialURL'].startswith('https://uscode.house.gov/') for x in expected)
+ if e['country']=='GB':
+  assert d['sourceFamily']=='UK-CLML' and d['sourceRepository']=='world-law-uk' and d['sourceBaseURL']=='https://nanalab.kr/world-law-uk/'
+  assert json.loads(review)['sourceFamily']=='UK-CLML' and json.loads(review)['country']=='GB'
+  assert not json.loads(review)['rightsEditionScope']['publicDomain'] and json.loads(review)['rightsEditionScope']['positiveLicence'].startswith('Open Government Licence v3.0')
+  assert all(x['language']=='en' and x['canonicalURL'].startswith(d['sourceBaseURL']+'world-laws/') and x['officialURL'].startswith('https://www.legislation.gov.uk/ukpga/2026/') for x in expected)
+ else:
+  assert all(x['language']=='en' and x['canonicalURL'].startswith(d['sourceBaseURL']+'world-laws/') and x['officialURL'].startswith('https://uscode.house.gov/') for x in expected)
+
  assert d['exactPagesVerified'] and d['allPublicSourceEntitiesMatched'] and d['sourceOriginalsOrHistoryRemoved']==False
  assert e['navigationAliases']==json.loads((S/e['sourceReleasePath']/'release-info.json').read_bytes())['navigationAliases']
  assert load(e['localReleasePath']+'source-admission.json')==e
