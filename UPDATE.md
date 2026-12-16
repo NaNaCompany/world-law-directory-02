@@ -7,3 +7,7 @@ Adds382 original-source body links,381 within-batch body hashes and380 globally 
 ## 2026-12-16 — Verified Title49 source links
 
 Adds1311 original-body links with1310 new wordings. Source09 exactGitarchive/Pages/allHTTP completed before admission. Earlier Title48 collection,its382links andfive fixed file hashes remain exact. Body copy0;existing original/history/root aggregates unchanged. Eight source-body translation targets are separate. All generatedHTML/publisher/localguard/banner andevery sourcecatalog binding are checked;new collection files are protected.
+
+## 2026-12-16 — Verified Title50 continuation
+
+Adds939 original source-context links and936 globally new wordings after exact source09 Git/Pages/all-public-entity verification. Existing Title48 andTitle49 fixed collections,1,693 links andten protected files remain unchanged. The directory now links2,632 original bodies without copying legal bodies. One new source has an explicit table omission; original-source edition,reuse andpartial-text notices remain attached. Every HTML retains publisher integrations,noscript,preview guard andshared banner.
