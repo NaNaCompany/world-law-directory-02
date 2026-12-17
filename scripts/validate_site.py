@@ -22,13 +22,16 @@ for e in c['collections']:
  review=(S/e['sourceReleasePath']/'source-review.json').read_bytes();assert sha(review)==d['publicSourceReviewSHA256'];assert json.loads(review)['passed']
  if e['country']=='GB':
   assert d['sourceFamily']=='UK-CLML'
-  if e['id'] in ['ukpga-2021-20261217','ukpga-2022-20261217','ukpga-2023-20261217']:
+  if e['id'] in ['ukpga-2020-20261217','ukpga-2021-20261217','ukpga-2022-20261217','ukpga-2023-20261217']:
    assert d['sourceRepository']=='world-law-uk-02' and d['sourceBaseURL']=='https://nanalab.kr/world-law-uk-02/'
   else:
    assert d['sourceRepository']=='world-law-uk' and d['sourceBaseURL']=='https://nanalab.kr/world-law-uk/'
   assert json.loads(review)['sourceFamily']=='UK-CLML' and json.loads(review)['country']=='GB'
   assert not json.loads(review)['rightsEditionScope']['publicDomain'] and json.loads(review)['rightsEditionScope']['positiveLicence'].startswith('Open Government Licence v3.0')
-  if e['id']=='ukpga-2021-20261217':
+  if e['id']=='ukpga-2020-20261217':
+   assert json.loads(review)['sourceYear']==2020 and json.loads(review)['sourceBodyPages']==1270
+   assert all(x['language']=='en' and x['canonicalURL'].startswith(d['sourceBaseURL']+'world-laws/') and x['officialURL'].startswith('https://www.legislation.gov.uk/ukpga/2020/') for x in expected)
+  elif e['id']=='ukpga-2021-20261217':
    assert json.loads(review)['sourceYear']==2021 and json.loads(review)['sourceBodyPages']==1204
    assert all(x['language']=='en' and x['canonicalURL'].startswith(d['sourceBaseURL']+'world-laws/') and x['officialURL'].startswith('https://www.legislation.gov.uk/ukpga/2021/') for x in expected)
   elif e['id']=='ukpga-2022-20261217':
